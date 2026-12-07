@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply to work with Micheal Olowofela on a graphic design, branding, or fashion project.">
+    <meta name="author" content="Micheal Olowofela">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <title>Project Application | Micheal Olowofela</title>
+</head>
+<body>
+
+    <header>
+        <h1>Start a Project With Me</h1>
+        <p>Tell Me About Your Creative Vision</p> 
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About Me</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Project Application Form</h2>
+
+            <p>
+                Thank you for considering me for your project. Please complete the form below with accurate information so I can understand your requirements.
+            </p>
+        </section>
+
+        <form action="mailto:yourname@example.com"
+              method="post"
+              enctype="text/plain">
+
+            <fieldset>
+                <legend>Client Information</legend>
+
+                <p>
+                    <label for="client-name">Full Name:</label>
+                    <input type="text"
+                           id="client-name"
+                           name="client-name"
+                           minlength="2"
+                           maxlength="80"
+                           required>
+                </p>
+
+                <p>
+                    <label for="client-email">Email Address:</label>
+                    <input type="email"
+                           id="client-email"
+                           name="client-email"
+                           required>
+                </p>
+
+                <p>
+                    <label for="client-phone">Phone Number:</label>
+                    <input type="tel"
+                           id="client-phone"
+                           name="client-phone"
+                           required>
+                </p>
+
+                <p>
+                    <label for="organisation">Business or Organisation Name:</label>
+                    <input type="text"
+                           id="organisation"
+                           name="organisation"
+                           maxlength="100">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Project Information</legend>
+
+                <p>
+                    <label for="project">What Service Do You Need?</label>
+
+                    <select id="project"
+                            name="project"
+                            required>
+
+                        <option value="">Choose a service</option>
+                        <option value="logo">Logo Design</option>
+                        <option value="brand-identity">Brand Identity Design</option>
+                        <option value="church-graphics">Church Graphics</option>
+                        <option value="social-media">Social Media Design</option>
+                        <option value="fashion">Fashion and Clothing</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="project-title">Project Title:</label>
+                    <input type="text"
+                           id="project-title"
+                           name="project-title"
+                           required>
+                </p>
+
+                <p>
+                    <label for="budget">Estimated Project Budget:</label>
+
+                    <select id="budget" name="budget">
+                        <option value="">Select your budget</option>
+                        <option value="below-50000">Below ₦50,000</option>
+                        <option value="50000-100000">₦50,000 - ₦100,000</option>
+                        <option value="100000-200000">₦100,000 - ₦200,000</option>
+                        <option value="above-200000">Above ₦200,000</option>
+                    </select>
+                </p>
+
+                <p>How Urgent Is Your Project?</p>
+
+                <label>
+                    <input type="radio"
+                           name="urgency"
+                           value="urgent"
+                           required>
+                    Urgent
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="urgency"
+                           value="normal">
+                    Normal
+                </label>
+
+                <label>
+                    <input type="radio"
+                           name="urgency"
+                           value="flexible">
+                    Flexible
+                </label>
+
+                <p>
+                    <label for="deadline">Expected Completion Date:</label>
+                    <input type="date"
+                           id="deadline"
+                           name="deadline">
+                </p>
+
+                <p>
+                    <label for="description">Describe Your Project:</label>
+                    <textarea id="description"
+                              name="description"
+                              rows="8"
+                              cols="45"
+                              minlength="20"
+                              maxlength="3000"
+                              required></textarea>
+                </p>
+
+                <p>
+                    <label>
+                        <input type="checkbox"
+                               name="terms"
+                               value="accepted"
+                               required>
+                        I confirm that the information provided is correct.
+                    </label>
+                </p>
+            </fieldset>
+
+            <button type="submit">Submit Project Application</button>
+
+        </form>
+
+        <p>
+            Need more information?
+            <a href="../services.html">View my services</a>
+            or <a href="../contact.html">contact me directly</a>.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Micheal Olowofela.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Micheal Olowofela for graphic design, brand identity, fashion, and creative collaborations.">
+    <meta name="author" content="Micheal Olowofela">
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <title>Contact Me | Micheal Olowofela</title>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+        <p>Let's Discuss Your Next Creative Project</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+
+            <p>
+                I am open to discussing creative projects, professional opportunities, and collaborations.
+            </p>
+
+            <p>
+                Whether you need a brand identity, church graphics, fashion services, or simply want to connect, feel free to reach out.
+            </p>
+        </section>
+
+        <section>
+            <h2>My Contact Information</h2>
+
+            <address>
+                <p>
+                    Email:
+                    <a href="mailto:olowofelamicheal1@gmail.com">
+                        olowofelamicheal1@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    Telephone:
+                    <a href="tel:+2349025362884">
+                        +234 902 536 2884
+                    </a>
+                </p>
+            </address>
+        </section>
+
+        <section>
+            <h2>Send Me a Message</h2>
+
+            <form action="mailto:olowofelamicheal1@gmai.com"
+                  method="post"
+                  enctype="text/plain">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="name">Full Name:</label>
+                        <input type="text"
+                               id="name"
+                               name="name"
+                               minlength="2"
+                               maxlength="80"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Telephone Number:</label>
+                        <input type="tel"
+                               id="phone"
+                               name="phone"
+                               required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Enquiry Details</legend>
+
+                    <p>
+                        <label for="subject">Subject:</label>
+
+                        <select id="subject"
+                                name="subject"
+                                required>
+
+                            <option value="">Select a subject</option>
+                            <option value="graphic-design">Graphic Design</option>
+                            <option value="branding">Brand Identity</option>
+                            <option value="fashion">Fashion Services</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>Preferred Contact Method:</p>
+
+                    <label>
+                        <input type="radio"
+                               name="contact-method"
+                               value="email"
+                               required>
+                        Email
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="contact-method"
+                               value="phone">
+                        Telephone
+                    </label>
+
+                    <p>
+                        <label for="message">Your Message:</label>
+                        <textarea id="message"
+                                  name="message"
+                                  rows="7"
+                                  cols="40"
+                                  minlength="10"
+                                  maxlength="2000"
+                                  required></textarea>
+                    </p>
+
+                    <p>
+                        <label>
+                            <input type="checkbox"
+                                   name="consent"
+                                   value="yes"
+                                   required>I agree to be contacted about my enquiry.
+                        </label>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit Message</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="index.html">Back to Home</a></p>
+        <p>&copy; 2026 Micheal Olowofela.</p>
+    </footer>
+
+</body>
+</html>
